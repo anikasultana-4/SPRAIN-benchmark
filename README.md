@@ -26,7 +26,7 @@ data/
   sprain.jsonl            the benchmark: one JSON record per case (all fields, dialogue included)
   sprain_cases.csv        the same cases as a flat table (no long text), for spreadsheets
   doctor_prompts.jsonl    the exact doctor input for every case, with the 3D click and without it
-avatar/
+avatar_3d_reading/
   clicks_3d_130.csv       the 130 recorded avatar clicks with their raw 3D values
   click_readings.csv      three LLMs reading each raw click into a body part and side
 results/
