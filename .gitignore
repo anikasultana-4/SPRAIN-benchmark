@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/case_texts.jsonl
+unscored_pairs.csv

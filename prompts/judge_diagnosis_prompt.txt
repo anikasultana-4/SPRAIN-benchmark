@@ -1,0 +1,17 @@
+You are grading a sports-medicine diagnosis against the true diagnosis.
+
+True diagnosis: {true}
+Predicted diagnosis: {pred}
+
+Score:
+2 = the SAME injury in the SAME structure (wording may differ; e.g. "ACL tear" = "anterior cruciate ligament rupture").
+    Extra detail in one of them is fine if the core injury and structure are the same.
+1 = CLOSE but not the same: the right structure with a different injury type, or the same injury type in a
+    neighbouring structure of the same joint (e.g. "PCL tear" for "ACL tear", "ankle sprain" for "ATFL tear").
+0 = a different injury or a different structure.
+If the true diagnosis names several injuries (e.g. "ACL rupture with medial meniscus tear"), a prediction that names
+the MAIN (first-named) injury correctly scores 2; one that names only a secondary injury scores at most 1.
+
+Answer in exactly this format:
+REASON: <one sentence>
+SCORE: <0, 1 or 2>

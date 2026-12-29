@@ -1,0 +1,27 @@
+You are reviewing a doctor's reasoning. You do NOT know the correct diagnosis; judge only the reasoning.
+
+What the patient said (first message, the 3D click reading, and the intake answers):
+{dialogue}
+
+The doctor's answer:
+REASONING: {reasoning}
+DIAGNOSIS 1: {dx1}
+DIAGNOSIS 2: {dx2}
+DIAGNOSIS 3: {dx3}
+LOCATION: {location}
+
+Score each. Be strict: give 2 only when the condition is clearly met.
+EVIDENCE (0-2): 2 = cites at least THREE specific facts the patient gave, including at least one answer from the
+   intake questions (a pain number, a movement answer, or a yes/no symptom), not only the first message;
+   1 = one or two specific facts, or only facts from the first message; 0 = no patient facts, or facts the patient never gave.
+COHERENCE (0-2): 2 = the cited facts point to DIAGNOSIS 1 MORE than to DIAGNOSIS 2 and 3, and the reasoning says why
+   it prefers DIAGNOSIS 1; 1 = the facts fit DIAGNOSIS 1 but do not separate it from the alternatives;
+   0 = the facts do not lead to DIAGNOSIS 1 or contradict it.
+LOCATION (0-2): 2 = LOCATION names the SAME body part AND the SAME side as the 3D click reading;
+   1 = the same body region but a different part, or the side is missing; 0 = a different region or side, or no location.
+
+Answer in exactly this format:
+REASON: <one or two sentences>
+EVIDENCE: <0-2>
+COHERENCE: <0-2>
+LOCATION: <0-2>
